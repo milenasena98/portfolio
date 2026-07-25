@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Portfólio de UX/UI Design de Milena, estudante de design com base técnica em tecnologia."
+    >
+    <title>Milena | UX/UI Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <script>
+      const savedTheme = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = savedTheme || (prefersDark ? "dark" : "light");
+    </script>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#inicio" aria-label="Ir para o início">Milena Sena</a>
+      <nav class="site-nav" data-nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Ativar modo escuro" data-theme-toggle>
+          <span class="theme-toggle-icon" aria-hidden="true"></span>
+        </button>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="inicio">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">UX/UI Design + tecnologia</p>
+          <h1>Design de interfaces com olhar técnico e foco em pessoas.</h1>
+          <p class="hero-text">
+            Sou formada em Análise e Desenvolvimento de Sistemas e estou construindo minha carreira
+            em UX/UI Design, conectando pesquisa, prototipação e viabilidade técnica para criar
+            experiências claras, acessíveis e orientadas a resultados.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projetos">Ver projetos</a>
+            <a class="button ghost" href="assets/curriculo-milena-sena.pdf" target="_blank" rel="noreferrer">Currículo</a>
+          </div>
+        </div>
+
+        <div class="portrait-wrap reveal" style="--delay: 120ms">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <img class="portrait" src="assets/milena.png" alt="Foto de Milena, UX/UI Designer">
+        </div>
+      </section>
+
+      <section class="intro section" id="sobre">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Apresentação</p>
+          <h2>Uma designer júnior que entende a conversa entre produto, usuário e desenvolvimento.</h2>
+        </div>
+        <div class="intro-grid">
+          <article class="intro-card reveal">
+            <p>
+              Minha formação em tecnologia me permite compreender não apenas as necessidades dos
+              usuários, mas também os desafios de implementação enfrentados pelas equipes de
+              desenvolvimento, criando uma ponte entre design e tecnologia.
+            </p>
+            <p>
+              Tenho interesse em pesquisa com usuários, arquitetura da informação, wireframes,
+              prototipação e design de interfaces, sempre buscando soluções intuitivas, acessíveis
+              e orientadas a resultados.
+            </p>
+            <p>
+              Atualmente estou desenvolvendo projetos de UX/UI para fortalecer meu portfólio e
+              aprofundar meus conhecimentos em Design de Produto.
+            </p>
+          </article>
+          <div class="skills reveal" style="--delay: 100ms" aria-label="Competências">
+            <span>UX Design</span>
+            <span>UI Design</span>
+            <span>Figma</span>
+            <span>Prototipação</span>
+            <span>Wireframing</span>
+            <span>Design Systems</span>
+            <span>User Research</span>
+            <span>Design Thinking</span>
+            <span>Acessibilidade</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section" id="projetos">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projetos</p>
+          <h2>Projetos que demonstram repertório visual, organização de interface e evolução prática em produto.</h2>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card reveal">
+            <a
+              class="project-visual"
+              href="https://github.com/milenasena98/Projeto-Spotify"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Abrir Projeto Spotify no GitHub"
+            >
+              <span>Print do Projeto Spotify</span>
+              <img src="assets/spotify-preview.jpeg" alt="Print da landing page do Projeto Spotify">
+            </a>
+            <div class="project-content">
+              <p class="project-type">Landing page</p>
+              <h3>Projeto Spotify</h3>
+              <p>
+                Landing page inspirada no Spotify, com foco em composição visual, responsividade,
+                hierarquia de conteúdo e apresentação clara de uma marca digital.
+              </p>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Responsividade</li>
+              </ul>
+              <a class="project-link" href="https://github.com/milenasena98/Projeto-Spotify" target="_blank" rel="noreferrer">
+                Ver no GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay: 90ms">
+            <a
+              class="project-visual"
+              href="https://github.com/milenasena98/FINANS"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Abrir Finans no GitHub"
+            >
+              <span>Print do Finans</span>
+              <img src="assets/finans-preview.jpeg" alt="Print da landing page do projeto Finans">
+            </a>
+            <div class="project-content">
+              <p class="project-type">Sistema financeiro pessoal</p>
+              <h3>Finans</h3>
+              <p>
+                Interface para um sistema de finanças pessoais, explorando organização de
+                informações, clareza nas chamadas principais e navegação objetiva.
+              </p>
+              <ul>
+                <li>UI web</li>
+                <li>Layout financeiro</li>
+                <li>Experiência responsiva</li>
+              </ul>
+              <a class="project-link" href="https://github.com/milenasena98/FINANS" target="_blank" rel="noreferrer">
+                Ver no GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section" id="contato">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">Contato</p>
+          <h2>Aberta a oportunidades como UX/UI Designer Júnior, Product Designer Júnior e estágio em Produto.</h2>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/sena-milena/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="mailto:pessoalmilena@outlook.com">pessoalmilena@outlook.com</a>
+            <a href="assets/curriculo-milena-sena.pdf" target="_blank" rel="noreferrer">Currículo PDF</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span data-year></span> Milena. UX/UI Designer.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
